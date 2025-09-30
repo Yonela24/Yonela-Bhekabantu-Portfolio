@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yonela Bhekabantu Portfolio</title>
+</head>
+<body>
+    <section class="intro">
+        <video autoplay loop muted id="background"> <source src="6550972-hd_1080_1920_25fps.mp4" type="video/mp4"></video>
+        <h1>The Power</h1>
+        <div id="testi">
+        <h2>Introducing Thumper</h2>
+        <p>The creative and enegertic designer that creates precise taps. Sign up for a chance to try one. </p>
+        <button><a href="index.html">Learn More</a></button>
+    </section>
+    <section>
+        <form action="" method="get" class="Contact">
+            <h1>Contact Us</h1>
+            <p>Interested in trying one? Use the form below to get in touch.</p>
+            <div id="details">
+
+                <div id="name">
+                    <label for="input">Name</label><br>
+                    <input type="text" name="Name" id="input" class="input">
+            </div>
+            <div id="name">
+            <label for="Company">Company</label><br>
+            <input type="text" name="Company" id="Company" class="input" >
+            </div>
+            </div>
+            <br>
+            <div class="email">
+           <div id="name"> 
+            <label for="Email">Email</label><br>
+            <input type="email" name="Email" id="Email" class="input">
+           </div>
+           <div id="name">
+            <label for="Subject">Subject</label><br>
+            <input type="text" name="Subjects" id="Subject" class="input">
+           </div>
+
+        </div>
+
+            <div id="message">
+                <label for="text">Message</label><br>
+                <textarea name="Message" id="text" rows="10" cols="50" wrap="soft" placeholder="Write your massage"></textarea>
+            </div>
+            <input type="submit" name="submit form" id="submit">
+        </form>
+    </section>
+    
+</body>
+<style>
+    body{
+        font-family: 'Times New Roman', Times, serif;
+        background-color:#944535;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+
+    }
+    #background{
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        min-width: 100%;
+        min-height: 100%;
+        z-index: -1;
+        object-fit: cover;
+        filter: opacity(20%);
+    }
+    section{
+        display: inline-block;
+    }
+    .intro{
+        width: 50%;
+        height: 100%;
+        justify-content:center;
+        align-items: center;
+        justify-items: center ;
+        align-content:center ;
+    }
+    button{
+        height: 40px;
+        width: 100px;
+        border-radius: 5px;
+        color: #fad6a6;
+        font-weight: bold;
+        font-size: 16px;
+        justify-items: center;
+        text-align: center;
+        border: 1px solid;
+        background-color: #944535;
+    }
+    button a{
+        list-style: none;
+        text-decoration: none;
+    }
+
+    .intro h1{
+        text-align: center;
+        font-size: 50px;
+        color: #fad6a6;
+
+    }
+    
+    .intro p{
+        width: 300px;
+        font-size: 16px;
+        align-content: center;
+        justify-content: center;
+        color: #ffffff;
+    }
+    .Contact h1{
+        margin: 5px;
+        color: #944535;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+    .Contact p{
+        margin: 5px;
+    }
+    .Contact{
+
+        display: block;
+        background-color:#fad6a6;
+        margin: 5px;
+        height: auto;
+        width: auto;
+        padding: 10px;
+        border-radius: 5px;
+        border: 2px solid #ffffff;
+        filter: opacity(95%);
+        
+    }
+    #details{
+        display: inline-flex;
+    }
+    #name{
+        margin: 5px;
+    }
+    .email{
+        display: inline-flex;
+    }
+    .input{
+        margin-top: 2px;
+        height: 30px;
+        border: 1px solid whitesmoke;
+        background-color: #944535;
+    }
+    #message{
+        margin: 5px;
+    }
+    #text{
+        margin-top: 2px;
+        background-color: #944535;
+        border-radius: 5px;
+        border: 0px solid;
+    }
+    #submit{
+        display: inline-flex;
+        color: #0d0c13;
+        width: 60px;
+        height: 30px;
+        border: 0px solid;
+        text-align: center;
+        justify-items: center;
+        margin:5px;
+        box-shadow: #944535 ;
+        align-items: center;
+        background-color: #ffffff;
+    }
+</style>
+</html>
